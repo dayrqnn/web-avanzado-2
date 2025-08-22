@@ -1,0 +1,53 @@
+.container {
+    background-color: white;
+    display: grid;
+    grid-template-columns: 150px 150px 150px;
+    grid-template-rows: 150px 150px 150px;
+    grid-template-areas: 
+        "item-1 item-2 item-2"
+        "item-3 item-3 item-4"
+        "item-5 item-6 item-7";
+}
+
+.item {
+    border: 0;
+    font-size: 4rem;
+    background-size: cover;
+    background-position: center;
+    margin: 0px;
+}
+
+.item-1 {
+    grid-area: item-1;
+    background-image: url('./img/neon.jpg');
+}
+.item-2 {
+    grid-area: item-2;
+    background-image: url('./img/jett.jpeg');
+}
+.item-3 {
+    grid-area: item-3;
+    background-image: url('./img/viper.png');
+}
+.item-4 {
+    grid-area: item-4;
+    background-image: url('./img/phoenix.jpg');
+    background-size: cover;
+    background-position: top center;
+}
+.item-5 {
+    grid-area: item-5;
+    background-image: url('./img/sova.jpg');
+}
+.item-6 {
+    grid-area: item-6;
+    background-image: url('./img/jett2.jpeg');
+    background-size: cover;
+    background-position: top center;
+}
+.item-7 {
+    grid-area: item-7;
+    background-image: url('./img/raze.jpeg');
+    background-size: cover;
+    background-position: top center;
+}
